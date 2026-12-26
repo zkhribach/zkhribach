@@ -1,16 +1,22 @@
-## Hi there 👋
+# Ziyad Khribach
 
-<!--
-**zkhribach/zkhribach** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevOps & Backend engineering student** at ESI Rabat (Digital Transformation & Information Systems).
+Looking for an **end-of-studies internship from February 2027** (DevOps / Cloud / Backend).
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Tools |
+|---|---|
+| DevOps & Cloud | Docker Compose, Jenkins, GitHub Actions, Maven, Nexus, Terraform, AWS, Azure |
+| Systems | Linux (Arch, Debian), self-hosted services, Nginx Proxy Manager |
+| Backend | Java / Spring Boot, Python / FastAPI, NestJS, Laravel |
+| Data | Kafka, Spark, HDFS, MongoDB, PostgreSQL |
+| Mobile | React Native / Expo, Android |
+
+## Projects
+
+
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/khribach-ziyad/)
